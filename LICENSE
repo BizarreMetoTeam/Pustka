@@ -1,0 +1,74 @@
+ПУСТКА: ЛІЦЕНЗІЯ
+Copyright (c) 2026 BizarreMetoTeam. Усі права захищено.
+
+Ця ліцензія стосується коду, графіки, звуків, музики, текстів та інших
+матеріалів гри «Пустка» в цьому репозиторії й у її релізах («Матеріали»).
+
+1. Дозволено
+   - переглядати й читати Матеріали в цьому репозиторії;
+   - завантажувати готову гру з офіційних релізів і грати в неї для себе;
+   - знімати й публікувати відео, стріми та скріншоти гри.
+
+2. Без письмового дозволу BizarreMetoTeam заборонено
+   - використовувати код чи інші Матеріали, повністю або частково,
+     у власних чи чужих проєктах, комерційних і некомерційних;
+   - копіювати, змінювати або поширювати Матеріали та створювати на їх
+     основі похідні роботи;
+   - розбирати програму, щоб дістати з неї код чи ресурси, крім випадків,
+     коли закон прямо це дозволяє;
+   - продавати гру або викладати її під іншою назвою чи від свого імені;
+   - використовувати Матеріали для навчання моделей машинного навчання.
+
+3. GitHub
+   Умови користування GitHub дозволяють іншим користувачам переглядати
+   публічні репозиторії та робити їхні форки в межах GitHub. Ця ліцензія
+   не обмежує цих прав, але й не дає жодних інших.
+
+4. Чужі компоненти
+   raylib і шрифт Press Start 2P мають власні ліцензії, їхні тексти лежать
+   у теці licenses/. Ця ліцензія їх не стосується.
+
+5. Без гарантій
+   Матеріали надаються «як є», без жодних гарантій. Автори не відповідають
+   за шкоду, пов'язану з їх використанням.
+
+Щоб отримати дозвіл, створіть Issue в цьому репозиторії.
+
+------------------------------------------------------------------------
+
+PUSTKA: LICENSE
+Copyright (c) 2026 BizarreMetoTeam. All rights reserved.
+
+This license covers the code, graphics, sounds, music, texts and other
+materials of the game "Pustka" in this repository and its releases
+(the "Materials").
+
+1. You may
+   - view and read the Materials in this repository;
+   - download the game from its official releases and play it personally;
+   - record and publish videos, streams and screenshots of the game.
+
+2. Without written permission from BizarreMetoTeam you may not
+   - use the code or other Materials, in whole or in part, in your own or
+     anyone else's projects, commercial or non-commercial;
+   - copy, modify or distribute the Materials, or create derivative works
+     based on them;
+   - reverse engineer the program to extract its code or assets, except
+     where the law expressly allows it;
+   - sell the game, or publish it under another name or as your own;
+   - use the Materials to train machine learning models.
+
+3. GitHub
+   The GitHub Terms of Service allow other users to view public
+   repositories and fork them within GitHub. This license does not limit
+   those rights and grants no others.
+
+4. Third-party components
+   raylib and the Press Start 2P font have their own licenses, found in the
+   licenses/ folder. This license does not apply to them.
+
+5. No warranty
+   The Materials are provided "as is", without warranty of any kind. The
+   authors are not liable for any damages arising from their use.
+
+To request permission, open an Issue in this repository.
